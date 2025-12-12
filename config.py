@@ -1,0 +1,28 @@
+
+KEY_ID = ""
+PRIVATE_KEY_PATH = "kalshi_key.pem"
+MARKET_TICKER = "KXLIGAMXGAME-25DEC11TIGTOL-TIG"   
+WS_URL = "wss://api.elections.kalshi.com/trade-api/ws/v2"
+
+
+
+BUY_PRICE = 0.75
+POSITION_SIZE = 1
+
+#Auto Buy : 
+AUTO_BUY = False
+AUTO_BUY_PRICE = 0.75 
+AUTO_BUY_COUNT = 1
+
+AUTO_TAKE_PROFIT = False
+TAKE_PROFIT_PRICE = 0
+
+ENABLE_MANUAL_PANIC = True
+PANIC_DROP_CENTS = 3   
+AUTO_CONFIRM_SECONDS = 15
+
+SELL_ALL_ON_PANIC = True   
+
+
+
+CONTRACT_COUNT = 0  # used only if SELL_ALL_ON_PANIC == False
